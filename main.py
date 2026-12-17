@@ -10,8 +10,8 @@ import os
 
 ENTRY = (
     "100g coarse coffee (raw-sugar size)+500g cold filtered water in jar; "
-    "stir, cover, steep 16h. Strain via paper filter; never squeeze"
-    "—bitter fines. Dilute 1:2 water/ice (1:15 final)."
+    "stir, cover, steep 16h. Strain via paper filter; never squeeze: "
+    "bitter fines. Dilute 1:2 water/ice (1:15 cup)."
 )
 
 
